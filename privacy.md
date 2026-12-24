@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last Updated: June 30, 2026**
+**Last Updated: December 24, 2026**
 
 Thrift ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains what information we collect, how we use it, who we share it with, and the choices you have when you use the Thrift mobile application and related services (the "App").
 
@@ -45,6 +45,10 @@ We share information only as needed to run the service:
   - **Stripe** — payment processing, seller payouts (Stripe Connect), identity verification, and sales tax calculation.
   - **Shippo** — shipping label creation and package tracking (uses ship-to/ship-from address details).
   - **Firebase / Google Cloud** — authentication, database, file storage, cloud functions, push notifications, and crash reporting.
+  - **Google Maps / Places** — hours, photos, ratings, and reviews on store pages. When you open a store page, the store's name, address, and area are sent to Google. We do not send Google your device location for this. Google may receive technical information such as your IP address and device details. Use of these features is subject to the [Google Maps/Google Earth Additional Terms of Service](https://maps.google.com/help/terms_maps.html) and the [Google Privacy Policy](https://policies.google.com/privacy).
+  - **Google Analytics** — understanding how the App is used, such as the features you use, your onboarding answers, scan values, and whether you subscribe.
+  - **Superwall** — showing and testing subscription offers, processing in-app purchases, and letting you know if a payment fails. Superwall receives a user ID, your username, subscription status and purchase history, push notification token, time zone, and information about which ad brought you to the App.
+  - **Appstack** — measuring which ads bring people to the App. Appstack receives a user ID, device information, and activity such as sign-ups, onboarding steps, and subscriptions. If you allow tracking when asked, this can include your device's advertising identifier. You can change this at any time in your device settings.
   - **OpenAI** — AI analysis of scan photos to identify items and estimate value. We do not send personally identifiable information with image data.
   - **eBay** — comparable-listing lookups generated from scans. No personal information is shared.
   - **Apple** — in-app subscription purchases and Sign in with Apple.
