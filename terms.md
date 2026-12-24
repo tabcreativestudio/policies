@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Last Updated: June 30, 2026**
+**Last Updated: December 24, 2026**
 
 Welcome to Thrift! These Terms of Service ("Terms") govern your use of the Thrift mobile application and related services ("App" or "Service"). By using Thrift, you agree to these Terms.
 
@@ -71,14 +71,14 @@ Your use of the marketplace is also subject to our Seller Agreement, Buyer Prote
 
 ## 6. Subscriptions and Payments
 
-### Free Features
-- Thrift store map access and basic browsing.
+### Thrift Pro
+A Thrift Pro subscription, which may start with a free trial, is required for new users. People who used the App before this requirement keep access to the thrift store map without a subscription. Thrift Pro includes:
+- Up to 100 scans per day with AI-powered price estimates.
+- The thrift store map, including fire picks and Goodwill Bins locations.
+- Your closet and its value.
+- The community and additional features as described in the App.
 
-### Premium Subscription (Thrift Pro)
-- Unlimited scans with AI-powered price estimates.
-- Full map access and additional features as described in the App.
-
-Subscriptions are billed through Apple's App Store. Payment is charged to your Apple Account at confirmation of purchase. Subscriptions **automatically renew** at the stated price unless canceled at least 24 hours before the end of the current period. You can manage or cancel your subscription in your App Store account settings. Subscription refunds are handled by Apple according to its policies.
+Subscriptions are billed through Apple's App Store. Payment is charged to your Apple Account at confirmation of purchase or, if you start with a free trial, when the trial ends, unless you cancel at least 24 hours before then. Subscriptions **automatically renew** at the stated price unless canceled at least 24 hours before the end of the current period. You can manage or cancel your subscription in your App Store account settings. Subscription refunds are handled by Apple according to its policies.
 
 ## 7. User Conduct
 
@@ -111,7 +111,9 @@ User-submitted photos and content remain your property, but you grant us a world
 
 ## 10. Third-Party Services
 
-The App integrates with third-party services (Stripe, Shippo, OpenAI, Firebase/Google, eBay, Apple). Your use of these services through our App is subject to their respective terms and policies.
+The App integrates with third-party services (Stripe, Shippo, OpenAI, Firebase/Google, Google Maps, eBay, Apple, Superwall, Appstack). Your use of these services through our App is subject to their respective terms and policies.
+
+Store pages use Google Maps features and content. Your use of them is subject to the [Google Maps/Google Earth Additional Terms of Service](https://maps.google.com/help/terms_maps.html) and the [Google Privacy Policy](https://policies.google.com/privacy). Store hours, photos, ratings, and reviews come from third parties and may be out of date or incorrect.
 
 ## 11. Limitation of Liability
 
