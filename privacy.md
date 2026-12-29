@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last Updated: December 24, 2026**
+**Last Updated: December 29, 2026**
 
 Thrift ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains what information we collect, how we use it, who we share it with, and the choices you have when you use the Thrift mobile application and related services (the "App").
 
@@ -13,6 +13,7 @@ By using Thrift, you agree to the collection and use of information in accordanc
 - **Posts and closet.** The photos, captions, and item details you add when you share a find or save an item to your closet, including what you paid or sold it for if you enter it.
 - **Community activity.** Your comments, likes, follows, saved stores, and ratings of thrift stores.
 - **Scan photos.** Photos you take or select within the App to scan and identify clothing items.
+- **Age range.** During setup we ask for your age range (such as "under 18" or "18–24"), never your date of birth. You can choose not to say. We use it only to understand how different age groups use Thrift, and we do not share it with advertising partners.
 - **Support and reports.** Information you submit when you contact support or report a user or content.
 
 ### Information Collected Automatically
